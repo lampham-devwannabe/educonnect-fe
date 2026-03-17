@@ -1,0 +1,169 @@
+/* Clean, minimal calendar styling */
+.fc {
+  --fc-border-color: #e2e8f0;
+  --fc-page-bg-color: #fff;
+  --fc-neutral-bg-color: #f8fafc;
+  --fc-event-bg-color: #3b82f6;
+  --fc-event-border-color: #2563eb;
+}
+
+/* Simple time slots */
+.fc .fc-timegrid-slot {
+  height: 70px !important;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+/* Clean time column styling */
+.simple-slot-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 6px 10px;
+  height: 100%;
+  border-right: 2px solid #e2e8f0;
+  background-color: #f8fafc;
+}
+
+.simple-time {
+  font-weight: 600;
+  font-size: 0.9rem;
+  color: #334155;
+}
+
+.simple-slot {
+  font-size: 0.7rem;
+  color: #64748b;
+  margin-top: 0px;
+}
+
+/* Enhanced event styling with modern design */
+.fc-timegrid-event {
+  border-radius: 8px !important;
+  overflow: hidden;
+}
+
+.fc-event {
+  border-radius: 8px !important;
+  box-shadow:
+    0 2px 8px rgba(0, 0, 0, 0.08),
+    0 1px 3px rgba(0, 0, 0, 0.06) !important;
+  border: none !important;
+  transition: all 0.2s ease-in-out;
+  overflow: hidden;
+}
+
+.fc-event:hover {
+  transform: translateY(-2px);
+  box-shadow:
+    0 4px 12px rgba(0, 0, 0, 0.12),
+    0 2px 6px rgba(0, 0, 0, 0.08) !important;
+}
+
+/* Enhanced available slot styling */
+
+.available-slot:hover {
+  background: linear-gradient(135deg, #f0fdf4 0%, #dcfce7 100%) !important;
+  border-color: #4ade80 !important;
+  box-shadow:
+    0 4px 12px rgba(34, 197, 94, 0.15),
+    0 2px 6px rgba(34, 197, 94, 0.1) !important;
+}
+
+/* Clean event styling */
+.simple-event {
+  padding: 4px 6px;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.simple-event-title {
+  font-weight: 500;
+  font-size: 0.8rem;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  margin-bottom: 2px;
+}
+
+.simple-event-info {
+  font-size: 0.7rem;
+  opacity: 0.85;
+}
+
+/* Clean header styling */
+.fc-col-header-cell {
+  background-color: #f1f5f9;
+  padding: 10px 0;
+}
+
+/* Simple weekend styling */
+.fc .fc-day-sat,
+.fc .fc-day-sun {
+  background-color: #f8fafc;
+}
+
+/* Current day highlight */
+.fc .fc-day-today {
+  background-color: #f0f9ff !important;
+}
+
+/* Improved scrollbars for header */
+.overflow-x-auto::-webkit-scrollbar {
+  height: 4px;
+}
+
+.overflow-x-auto::-webkit-scrollbar-thumb {
+  background-color: #cbd5e1;
+  border-radius: 4px;
+}
+
+.overflow-x-auto::-webkit-scrollbar-track {
+  background-color: #f1f5f9;
+}
+
+/* Hide scrollbar when not scrolling but maintain functionality */
+@media (hover: hover) {
+  .overflow-x-auto::-webkit-scrollbar {
+    height: 0;
+  }
+
+  .overflow-x-auto:hover::-webkit-scrollbar {
+    height: 4px;
+  }
+}
+
+/* Better mobile responsiveness */
+@media (max-width: 640px) {
+  .fc-col-header-cell-cushion {
+    padding: 4px !important;
+    font-size: 12px !important;
+  }
+
+  .fc-timegrid-slots tr {
+    height: 2.5em !important;
+  }
+
+  .simple-time {
+    font-size: 10px !important;
+    white-space: nowrap;
+    overflow: hidden;
+  }
+
+  .fc .fc-timegrid-slot {
+    height: 2.5em !important;
+  }
+}
+
+/* Improved calendar container */
+.calendar-container-wrapper {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+}
+
+.calendar-scroll-container {
+  width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
